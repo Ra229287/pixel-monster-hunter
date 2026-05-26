@@ -1,3 +1,4 @@
+``` 
 import * as THREE from 'three';
 
 interface Particle {
@@ -128,3 +129,4 @@ export class ParticleSystem {
     this.particles = [];
   }
 }
+```
